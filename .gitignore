@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+.wrangler/
+.env
+.dev.vars
+.DS_Store
+coverage/

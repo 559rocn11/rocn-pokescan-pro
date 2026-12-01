@@ -1,0 +1,6 @@
+{
+  "name": "POKEroc - Pokémon Card Camera Scanner & Physical Vault",
+  "description": "Professional Pokémon card camera scanner with Pokeball shutter, AI optical condition grading, physical slab vault, and live portfolio tracking for collectors.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
